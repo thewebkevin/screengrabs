@@ -1,0 +1,8 @@
+node_modules/
+
+# Input — contains personal URL lists
+urls.txt
+
+# Output files
+out/
+*.pdf
